@@ -1,0 +1,9 @@
+# ignore .txt file in root directory
+/*.txt
+# ignore all .log files in any directory
+**/*.log
+# ignore all files in temp directory
+temp/
+# ignore all .bak files in any directory
+**/*.bak
+household_power_consumption.txt/
